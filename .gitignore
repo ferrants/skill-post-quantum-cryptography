@@ -1,0 +1,21 @@
+# Audit artifacts: may contain hostnames and infrastructure details
+crypto-inventory.*
+hosts.txt
+ssh_hosts.txt
+*.pcap
+
+# Test keys and outputs from trying the recipes
+*.pem
+*.key
+*.crt
+*.age
+private-key.txt
+recipient.txt
+*.sig
+ct.bin
+ss*.bin
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/

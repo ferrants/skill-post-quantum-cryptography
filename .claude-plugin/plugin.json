@@ -1,0 +1,11 @@
+{
+  "name": "post-quantum-cryptography",
+  "version": "1.0.0",
+  "description": "Skill for post-quantum cryptography: audit code, infrastructure and live TLS/SSH endpoints for quantum readiness, choose algorithms (ML-KEM, ML-DSA, SLH-DSA, hybrids, CNSA 2.0), install PQ-capable tooling, and write or review PQ code, with verified read-only probe and scanner scripts.",
+  "author": {
+    "name": "Matt Ferrante"
+  },
+  "repository": "https://github.com/ferrants/skill-post-quantum-cryptography",
+  "license": "MIT",
+  "keywords": ["post-quantum", "pqc", "cryptography", "ml-kem", "ml-dsa", "tls", "ssh", "security", "audit", "cnsa"]
+}
